@@ -22,7 +22,7 @@ So far our pages forget everything on refresh. Today we add a **backend** (PHP) 
 
 2. **Demonstration 2: Mini Full-Stack TODO App** — Add, view, complete, and delete tasks stored in MySQL.
 
-   [week-10-todo-app](https://github.com/sjasthi/code4good/tree/main/weekly-planner/week-10-todo-app)
+   
 
 | Demo step | What to explore |
 | --- | --- |
